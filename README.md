@@ -671,6 +671,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Layout Builder](https://mvpplaceholder.com/) - Layout tool.
 * [Gridfi](https://gridfi.cc/) - Configurator and printing service.
 * [Gridfinity Generator](https://gridfinitygenerator.com/en) - Easily create custom 3D Gridfinity designs with this free, interactive tool. Export your designs as STL.
+* [Gridfinity Generator (.net)](https://gridfinitygenerator.net) - Free browser-based bins and baseplates on the 42 mm grid, plus a drawer layout planner that splits plates for your print bed and exports numbered STLs.
 * [ToolTrace](https://www.tooltrace.ai/) - Tool inserts, made in one click.
 * [TraceBin](https://tracebin.app/#) - Photo to bin generation - 2026-09-19. 
 * [TracetoForge](https://tracetoforge.com/) - Photo-to-STL tool insert generator. Supports Gridfinity, Milwaukee Packout, and custom trays. Multi-tool tracing, finger notch control, and multiple export formats (STL, 3MF, SVG, DXF).
