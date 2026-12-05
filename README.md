@@ -708,6 +708,8 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [3D MakerBench – Tool Cutout Generator](https://3dmakerbench.com/tool-cutout-generator) - Photo of your tools on A4/Letter paper to a Gridfinity insert with true-size cutouts and finger scoops - 2026-10-26.
 * [PrintParams](https://printparams.com/gridfinity/) - Bins, baseplates, lids, labels and cutout bins to the Gridfinity specification, made in your browser and downloaded as STL or 3MF - 2026-11-14.
 * [Form Fit Print](https://formfitprint.com/) -  Upload a 3D model of something you own. Form Fit Print cuts a pocket shaped to it into a Gridfinity bin - 2026-11-14.
+* [FormSTL – Gridfinity Bin & Baseplate Generator](https://formstl.com/gridfinity-generator) - Free, in-browser 42 mm bins and baseplates (magnet holes, stacking lips, dividers), watertight STL/3MF download, no signup - 2026-12-05.
+* [FormSTL – Photo-to-Cutout Generator](https://formstl.com/gridfinity-cutout-generator) - Oblique desk photo next to a credit card to custom tool cutout Gridfinity bins with adjustable tolerance and a free 1:1 A4 paper fit-check PDF (freemium) - 2026-12-05.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
