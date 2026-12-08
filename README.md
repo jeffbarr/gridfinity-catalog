@@ -706,9 +706,11 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Vaseverse](https://vaseverse.org/) - Generate bins with decorative surfaces - 2026-10-17.
 * [3D MakerBench – Gridfinity Bin & Baseplate Generator](https://3dmakerbench.com/gridfinity-bin-generator) - Free, in-browser bins (compartments, stacking lip, magnet and screw holes) and baseplates (magnets, screw holes, split to fit your printer bed), STL download - 2026-10-26.
 * [3D MakerBench – Tool Cutout Generator](https://3dmakerbench.com/tool-cutout-generator) - Photo of your tools on A4/Letter paper to a Gridfinity insert with true-size cutouts and finger scoops - 2026-10-26.
+* [SnapSTL Studio](https://stylefuse.top/stl/) - Pure-Python zero-dependency browser parametric STL generator for watertight 2-manifold Gridfinity bins (custom `nx × ny`, dividers, 6×2mm magnet sockets), Bambu AMS desiccant pods, and desk cable combs ([GitHub](https://github.com/Tomsabay/snapstl-studio)).
 * [PrintParams](https://printparams.com/gridfinity/) - Bins, baseplates, lids, labels and cutout bins to the Gridfinity specification, made in your browser and downloaded as STL or 3MF - 2026-11-14.
 * [Form Fit Print](https://formfitprint.com/) -  Upload a 3D model of something you own. Form Fit Print cuts a pocket shaped to it into a Gridfinity bin - 2026-11-14.
 * [3dfiles Gridfinity Generator](https://3dfiles.app/gridfinity-generator/) - In-browser bins (compartments, magnet holes, label shelves), baseplates and whole-drawer layouts split into tiles that fit your printer, as STL or 3MF - 2026-12-02.
+* [Gridlab](https://gridlab.es/en/) - Free browser generator (English/Spanish) for bins (dividers, label tabs, scoops, magnets, wall patterns), drawer-filling baseplates split to fit your bed, cases, trunks and stackable baskets; custom cutouts from a photo on A4 paper, SVG or DXF; STL/3MF download - 2026-11-30.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
