@@ -671,6 +671,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Layout Builder](https://mvpplaceholder.com/) - Layout tool.
 * [Gridfi](https://gridfi.cc/) - Configurator and printing service.
 * [Gridfinity Generator](https://gridfinitygenerator.com/en) - Easily create custom 3D Gridfinity designs with this free, interactive tool. Export your designs as STL.
+* [Gridfinity Generator (.net)](https://gridfinitygenerator.net) - Free browser-based bins and baseplates on the 42 mm grid, plus a drawer layout planner that splits plates for your print bed and exports numbered STLs.
 * [ToolTrace](https://www.tooltrace.ai/) - Tool inserts, made in one click.
 * [TraceBin](https://tracebin.app/#) - Photo to bin generation - 2026-09-19. 
 * [TracetoForge](https://tracetoforge.com/) - Photo-to-STL tool insert generator. Supports Gridfinity, Milwaukee Packout, and custom trays. Multi-tool tracing, finger notch control, and multiple export formats (STL, 3MF, SVG, DXF).
@@ -706,9 +707,15 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Vaseverse](https://vaseverse.org/) - Generate bins with decorative surfaces - 2026-10-17.
 * [3D MakerBench – Gridfinity Bin & Baseplate Generator](https://3dmakerbench.com/gridfinity-bin-generator) - Free, in-browser bins (compartments, stacking lip, magnet and screw holes) and baseplates (magnets, screw holes, split to fit your printer bed), STL download - 2026-10-26.
 * [3D MakerBench – Tool Cutout Generator](https://3dmakerbench.com/tool-cutout-generator) - Photo of your tools on A4/Letter paper to a Gridfinity insert with true-size cutouts and finger scoops - 2026-10-26.
+* [SnapSTL Studio](https://stylefuse.top/stl/) - Pure-Python zero-dependency browser parametric STL generator for watertight 2-manifold Gridfinity bins (custom `nx × ny`, dividers, 6×2mm magnet sockets), Bambu AMS desiccant pods, and desk cable combs ([GitHub](https://github.com/Tomsabay/snapstl-studio)).
 * [PrintParams](https://printparams.com/gridfinity/) - Bins, baseplates, lids, labels and cutout bins to the Gridfinity specification, made in your browser and downloaded as STL or 3MF - 2026-11-14.
 * [Form Fit Print](https://formfitprint.com/) -  Upload a 3D model of something you own. Form Fit Print cuts a pocket shaped to it into a Gridfinity bin - 2026-11-14.
 * [GridfinityTool](https://gridfinitytool.com) - Browser-based Gridfinity bin and drawer baseplate generator with drawer presets (IKEA Alex, Husky, US General), automatic printer-bed splitting with dovetail joints, and watertight STL / multi-plate 3MF export - 2026-12-06.
+* [FormSTL – Gridfinity Bin & Baseplate Generator](https://formstl.com/gridfinity-generator) - Free, in-browser 42 mm bins and baseplates (magnet holes, stacking lips, dividers), watertight STL/3MF download, no signup - 2026-12-05.
+* [FormSTL – Photo-to-Cutout Generator](https://formstl.com/gridfinity-cutout-generator) - Oblique desk photo next to a credit card to custom tool cutout Gridfinity bins with adjustable tolerance and a free 1:1 A4 paper fit-check PDF (freemium) - 2026-12-05.
+* [TypePart Gridfinity generator](https://typepart.com/parts/gridfinity-bin) - Gridfinity-compatible bins from 1 x 1 to 8 x 8 with sliders for height, wall and magnet holes, a 3D preview and measured sizes. The STL of any size is free with no account. No stacking lip yet - 2026-12-04.
+* [3dfiles Gridfinity Generator](https://3dfiles.app/gridfinity-generator/) - In-browser bins (compartments, magnet holes, label shelves), baseplates and whole-drawer layouts split into tiles that fit your printer, as STL or 3MF - 2026-12-02.
+* [Gridlab](https://gridlab.es/en/) - Free browser generator (English/Spanish) for bins (dividers, label tabs, scoops, magnets, wall patterns), drawer-filling baseplates split to fit your bed, cases, trunks and stackable baskets; custom cutouts from a photo on A4 paper, SVG or DXF; STL/3MF download - 2026-11-30.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
