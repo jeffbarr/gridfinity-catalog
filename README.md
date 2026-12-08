@@ -682,6 +682,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Drawer Organizer Designer](https://www.solidair.co/gridfinity) - Web tool to design full-drawer Gridfinity layouts.
 * [Gridfinity Refinery](https://gridfinity.us/) - Bin and baseplate generator.
 * [Tracemate](https://tracematehq.com/) - Custom gridfinity cutouts from a picture.
+* [GridfinityPlanner](https://gridfinityplanner.com/) - Free browser generator for watertight 42mm bins and drawer baseplates, with automatic print-bed splitting for Bambu/Prusa/Ender and STL, 3MF, or ZIP export. Independent tool, not affiliated with the Gridfinity project.
 * [Gridfinity Rebase](https://gridfinity.tools/rebase/) - Replace bases in STL files.
 * [GridPilot](https://gridpilot.us/) - AI-powered custom Gridfinity tray generator. Photo-based tool detection, auto-layout, 3D labels, per-tool depth/color, and 3MF export.
 * [Gridfinity Carve](https://gridfinity.liorbk.com/) - Carve bins from photos - 2026-03-23.
