@@ -716,6 +716,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [TypePart Gridfinity generator](https://typepart.com/parts/gridfinity-bin) - Gridfinity-compatible bins from 1 x 1 to 8 x 8 with sliders for height, wall and magnet holes, a 3D preview and measured sizes. The STL of any size is free with no account. No stacking lip yet - 2026-12-04.
 * [3dfiles Gridfinity Generator](https://3dfiles.app/gridfinity-generator/) - In-browser bins (compartments, magnet holes, label shelves), baseplates and whole-drawer layouts split into tiles that fit your printer, as STL or 3MF - 2026-12-02.
 * [Gridlab](https://gridlab.es/en/) - Free browser generator (English/Spanish) for bins (dividers, label tabs, scoops, magnets, wall patterns), drawer-filling baseplates split to fit your bed, cases, trunks and stackable baskets; custom cutouts from a photo on A4 paper, SVG or DXF; STL/3MF download - 2026-11-30.
+* [GridfinityGen](https://gridfinitygen.com/?ref=gh-gridcatalog) - Bins (half units, dividers, magnets, scoops) and drawer-sized baseplates split for your print bed, with a drawer planner and STL, 3MF or STEP downloads. Based on ostat's Gridfinity Extended.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
