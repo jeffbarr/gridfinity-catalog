@@ -718,6 +718,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [3dfiles Gridfinity Generator](https://3dfiles.app/gridfinity-generator/) - In-browser bins (compartments, magnet holes, label shelves), baseplates and whole-drawer layouts split into tiles that fit your printer, as STL or 3MF - 2026-12-02.
 * [Gridlab](https://gridlab.es/en/) - Free browser generator (English/Spanish) for bins (dividers, label tabs, scoops, magnets, wall patterns), drawer-filling baseplates split to fit your bed, cases, trunks and stackable baskets; custom cutouts from a photo on A4 paper, SVG or DXF; STL/3MF download - 2026-11-30.
 * [Gridfinity Designer](https://gridfinitydesigner.co.uk/) - Photo to Gridfinity - 2026-12-09.
+* [ReplixGrid](https://grid.replixcast.com/?lang=en) - Free, open-source browser tool for 42 mm Gridfinity bins and baseplates, drawer-fit layouts, and standalone organizers for desks and shelves. Exports STL and 3MF; no account required. - 2026-12-10.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
