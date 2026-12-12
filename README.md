@@ -483,6 +483,7 @@ You can also start with the [Gridfinity Master Collection](https://www.printable
 | [Stackable Shipping Container](https://makerworld.com/en/models/540866#profileId-458375) | 1x2 | 1 | STL | 2024-07-19 |
 | [Stackable Storage Basket](https://www.printables.com/model/1335756-stackable-gridfinity-storage-basket-parametric) | 2x2-5x5 | 162 | STL,3MF,OpenSCAD | 2025-07-09 |
 | [Stackable Sunglasses Organizer with Modular Dividers](https://makerworld.com/en/models/1518074-gridfinity-sunglasses-organizer-w-modular-divider#profileId-1590639) | 4x4,6x4 | 4 |3MF,STL | 2025-06-18 |
+|[Stackable LAN Tool Set](https://makerworld.com/en/models/3659558-stackable-lan-tool-set-gridfinity-3x5#profileId-4200058)  | 3x5 | 3 | STL,3MF | 2026-12-09 |
 | [Stackable Pen and Paper Tray](https://makerworld.com/en/models/2108904-gridfinity-stackable-pen-paper-trays) | 3x4 | 1 | STL,3MF | 2026-04-02 |
 | [Starbond CA Glue Variety Pack](https://www.printables.com/model/280137-starbond-ca-glue-variety-pack-holder-3-2oz-bottles) | 2x3 | 1 | STL | 2022-09-21 |
 | [Stanley Fatmax 6' Tape Measure](https://www.printables.com/model/1191042-gridfinity-bin-for-stanley-fatmax-6-tape-measure) | 2x2 | 1 | STL | 2025-02-23 | 
@@ -717,6 +718,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [3dfiles Gridfinity Generator](https://3dfiles.app/gridfinity-generator/) - In-browser bins (compartments, magnet holes, label shelves), baseplates and whole-drawer layouts split into tiles that fit your printer, as STL or 3MF - 2026-12-02.
 * [Gridlab](https://gridlab.es/en/) - Free browser generator (English/Spanish) for bins (dividers, label tabs, scoops, magnets, wall patterns), drawer-filling baseplates split to fit your bed, cases, trunks and stackable baskets; custom cutouts from a photo on A4 paper, SVG or DXF; STL/3MF download - 2026-11-30.
 * [Draweroo](https://draweroo.com/) - Free drawer organizer generator in the browser: enter the inside size of a drawer and it fills it wall to wall (leftover space becomes a solid rim), splits the baseplate to fit your printer bed and cuts it around pipes or brackets in the drawer. Draw bins with dividers and text labels (two-colour 3MF). Presets for IKEA ALEX, MALM, HEMNES, Husky and Milwaukee Packout drawers. STL/3MF download is free without an account; optional paid AI layout from a list or a photo - 2026-12-09.
+* [Gridfinity Designer](https://gridfinitydesigner.co.uk/) - Photo to Gridfinity - 2026-12-09.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
