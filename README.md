@@ -668,6 +668,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Parametric Gridfinity Web UI (perplexing labs)](https://gridfinity.perplexinglabs.com) - Custom bins and bases as STL files.
 * [Gridfinity Bin Creator](https://gridfinity.bouwens.co/) - Generates custom Gridfinity baseplate and bin (divider, holey, solid, and light) STL files.
 * [Gridfinity Parametric Web Generator](https://vector76.github.io/Web_OpenSCAD_Customizer/gridfinity_bins.html) - Generates custom Gridfinity divider bin STL files.
+* [MakeGridfinity](https://makegridfinity.cc/) - Browser-based drawer layouts, bins, split baseplates, and photo-traced tool cutouts. Exports STL and 3MF.
 * [Gridfinity Onshape Bins/Bases](https://github.com/rugbymauri/onshape-gridfinity) - Make Bins and Bases from a Template for onshape.
 * [Layout Builder](https://mvpplaceholder.com/) - Layout tool.
 * [Gridfi](https://gridfi.cc/) - Configurator and printing service.
@@ -684,6 +685,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Drawer Organizer Designer](https://www.solidair.co/gridfinity) - Web tool to design full-drawer Gridfinity layouts.
 * [Gridfinity Refinery](https://gridfinity.us/) - Bin and baseplate generator.
 * [Tracemate](https://tracematehq.com/) - Custom gridfinity cutouts from a picture.
+* [GridfinityPlanner](https://gridfinityplanner.com/) - Free browser generator for watertight 42mm bins and drawer baseplates, with automatic print-bed splitting for Bambu/Prusa/Ender and STL, 3MF, or ZIP export. Independent tool, not affiliated with the Gridfinity project.
 * [Gridfinity Rebase](https://gridfinity.tools/rebase/) - Replace bases in STL files.
 * [GridPilot](https://gridpilot.us/) - AI-powered custom Gridfinity tray generator. Photo-based tool detection, auto-layout, 3D labels, per-tool depth/color, and 3MF export.
 * [Gridfinity Carve](https://gridfinity.liorbk.com/) - Carve bins from photos - 2026-03-23.
@@ -719,6 +721,8 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Gridlab](https://gridlab.es/en/) - Free browser generator (English/Spanish) for bins (dividers, label tabs, scoops, magnets, wall patterns), drawer-filling baseplates split to fit your bed, cases, trunks and stackable baskets; custom cutouts from a photo on A4 paper, SVG or DXF; STL/3MF download - 2026-11-30.
 * [Gridfinity Designer](https://gridfinitydesigner.co.uk/) - Photo to Gridfinity - 2026-12-09.
 * [SliceDock Gridfinity Drawer Planner & Generator](https://slicedock.com/gridfinity-generator/) - Free browser-local generator built on manifold-3d WebAssembly with no account required. Accepts inches, cm, or mm with IKEA (Alex, MALM, MICKE) and US toolbox presets, splits oversized baseplates evenly across 180 mm, 220 mm, or 256 mm beds, adds anti-slip edge spacers, counts 6x2 mm magnets, and exports STL or 3MF files - 2026-12-11.
+* [ReplixGrid](https://grid.replixcast.com/?lang=en) - Free, open-source browser tool for 42 mm Gridfinity bins and baseplates, drawer-fit layouts, and standalone organizers for desks and shelves. Exports STL and 3MF; no account required. - 2026-12-10.
+* [ShapeBench Gridfinity generators](https://shapebench.app/gridfinity-bin-generator) - Free in-browser generators for bins (compartments, magnet holes, stacking lip) and [baseplates](https://shapebench.app/gridfinity-baseplate-generator); STL or 3MF, no account - 2026-12-10.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
