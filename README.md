@@ -661,6 +661,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 | [Parametric Gap Fillers - Half-Grid](https://makerworld.com/en/models/3619270-parametric-gridfinity-gap-fillers-half-grid#profileId-4148743) | Parametric | - | STP,F3D | 2026-11-17 |
 | [Stackable Tray](https://makerworld.com/en/models/3639950-gridfinity-stackable-tray-parametric) | Parametric | - | | F3D+Customizer | 2026-11-18 |
 | [Frame Feet - Print Bins Footless](https://makerworld.com/en/models/3634745-gridfinity-frame-feet-print-bins-footless#profileId-4168671) | 2x2-7x7 | 6 | OpenSCAD+Customizer | 2026-11-18 | 
+| [Storage Box](https://makerworld.com/en/models/1635998-storage-box-gridfinity?from=recommend#profileId-1728274) | 3x5 | 1 | 2026-12-15 |
 
 # Online Generators
 
