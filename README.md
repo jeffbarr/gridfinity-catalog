@@ -724,6 +724,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [SliceDock Gridfinity Drawer Planner & Generator](https://slicedock.com/gridfinity-generator/) - Free browser-local generator built on manifold-3d WebAssembly with no account required. Accepts inches, cm, or mm with IKEA (Alex, MALM, MICKE) and US toolbox presets, splits oversized baseplates evenly across 180 mm, 220 mm, or 256 mm beds, adds anti-slip edge spacers, counts 6x2 mm magnets, and exports STL or 3MF files - 2026-12-11.
 * [ReplixGrid](https://grid.replixcast.com/?lang=en) - Free, open-source browser tool for 42 mm Gridfinity bins and baseplates, drawer-fit layouts, and standalone organizers for desks and shelves. Exports STL and 3MF; no account required. - 2026-12-10.
 * [ShapeBench Gridfinity generators](https://shapebench.app/gridfinity-bin-generator) - Free in-browser generators for bins (compartments, magnet holes, stacking lip) and [baseplates](https://shapebench.app/gridfinity-baseplate-generator); STL or 3MF, no account - 2026-12-10.
+* [CadForPrint Gridfinity Bin Generator](https://cadforprint.com/tools/gridfinity-generator) - Free browser-based generator for 42 mm flat-rim Gridfinity bins with custom compartments, tapered baseplate feet, and optional 6x2 mm magnet pockets. Runs locally with no account required and exports STL - 2026-12-18.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
