@@ -725,6 +725,8 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [ReplixGrid](https://grid.replixcast.com/?lang=en) - Free, open-source browser tool for 42 mm Gridfinity bins and baseplates, drawer-fit layouts, and standalone organizers for desks and shelves. Exports STL and 3MF; no account required. - 2026-12-10.
 * [ShapeBench Gridfinity generators](https://shapebench.app/gridfinity-bin-generator) - Free in-browser generators for bins (compartments, magnet holes, stacking lip) and [baseplates](https://shapebench.app/gridfinity-baseplate-generator); STL or 3MF, no account - 2026-12-10.
 * [CadForPrint Gridfinity Bin Generator](https://cadforprint.com/tools/gridfinity-generator) - Free browser-based generator for 42 mm flat-rim Gridfinity bins with custom compartments, tapered baseplate feet, and optional 6x2 mm magnet pockets. Runs locally with no account required and exports STL - 2026-12-18.
+* [Easy Gridfinity Generator](https://easygridfinitygenerator.com/) - Photo of your tools on A4 or Letter paper to a Gridfinity bin with a snug cutout for each tool; paper corners fix the scale and angle, the photo stays on your device. STL and 3MF. First bin free, then a one-time payment - 2026-12-17.
+* [Depthue Gridfinity Generator](https://depthue.com/tools/gridfinity-generator/) - Free in-browser bins (dividers, stacking lip, label shelf, 6x2 mm magnet or M3 screw holes) and baseplates up to 10x10, each checked as one closed solid before the STL or 3MF download, no account - 2026-12-16.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
