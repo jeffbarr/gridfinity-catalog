@@ -180,6 +180,7 @@ You can also start with the [Gridfinity Master Collection](https://www.printable
 | [Bins with Cover (1x1)](https://www.printables.com/model/665798-gridfinity-1-x-1-x-2-and-1-x-1-x-3-inserts-with-co) | 1x1 | 17 | STL | 2024-02-14 |
 | [Bins with Cover (2x1)](https://www.printables.com/model/672541-gridfinity-1-x-2-size-inserts-can-be-closed-indivi) | 2x1 | 24 | STEP,STL | 2024-02-14 |
 | [Bins with Dividers](https://makerworld.com/en/models/2046419-gridfinity-bins-with-dividers-collection#profileId-2208248) | 1x1-3x5 | 74 | STL,3MF | 2025-11-29 |
+| [Bins with Flip-Up Labels](https://makerworld.com/en/models/3809267-gridfinity-bins-with-flip-up-labels-1x1-1x2#profileId-4393619) | 1x1,1x2 | 6 | STL,3MF | 2026-12-19 |
 | [Bins with Latching Lids (1x1)](https://makerworld.com/en/models/1350573-gridfinity-1x1-bins-with-latching-lids-v1-0#profileId-1393156) | 1x1 | 3 | STL,3MF | 2025-06-02 |
 | [Bins with Latching Lids (1x2)](https://makerworld.com/en/models/1465547-gridfinity-1x2-bins-with-latching-lids-v1-0#profileId-1528803) | 1x2 | 3 | STL,3MF | 2025-06-02 |
 | [Bins with Latching Lids (1x3)](https://makerworld.com/en/models/1465565-gridfinity-1x3-bins-with-latching-lids-v1-0#profileId-1528827) | 1x3 | 3 | STL,3MF | 2025-06-02 |
@@ -447,6 +448,7 @@ You can also start with the [Gridfinity Master Collection](https://www.printable
 | [Scoop Bins - 4U](https://makerworld.com/en/models/3360948-gridfinity-scoop-bins-easy-access-parts-bins#profileId-3825688) | 1x1-5x6 | 21 | STL,3MF | 2026-11-14 |
 | [ScrewUnit](https://thangs.com/designer/K2_Kevin/3d-model/ScrewU-nit%20Hardware%20Organizer%20-%20nuts%2C%20bolts%2C%20screws-1004137?affiliateCode=ZOMBIEHEDGEHOG) | ? | ? | ? | 2024-06-15 | 
 | [Screwfinity Unit 2U Large](https://thangs.com/designer/ZombieHedgehog/3d-model/Screwfinity%20Unit%202U%20Large%20-%20The%20Gridfinity%20Storage%20Unit-1081351?image=1350915) | 3x5 | 1 | STL,3MF,STP,OBJ,FBX | 2024-06-15 |
+| [Sharps Bin with Disposable Insert](https://makerworld.com/en/models/3849550-gridfinity-sharps-bin-2x2-disposable-insert?appSharePlatform=copy#profileId-4449811) | 2x2 | 1 | STL,3MF | 2026-12-19 |
 | [Sharpie Holder](https://thangs.com/mythangs/file/191487) | 1x1 | 1 | STL | 2022-07-18 | 
 | [Sideless Bins](https://www.printables.com/model/209998-gridfinity-sideless-bins-and-platforms) | 1-5x5 | 27 | STL | 2022-06-18 |
 | [Skeleton Foot Model](https://makerworld.com/en/models/526675-gridfinity-foot#profileId-443632) | 2x3 | 1 | STL,3MF | 2025-09-27 |
