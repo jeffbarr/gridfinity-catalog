@@ -740,6 +740,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Fusion Gridfinity Generator Mod](https://github.com/jonmooreai/fusion-gridfinity-mod) - Generate baseplate from draws dimensions.
 * [Ultralight Bins - Parametric Generator Edition](https://www.printables.com/model/925520-gridfinity-ultra-light-bin-generator) - Create your own Gridfinity bin (OpenSCAD).
 * [Gridbox Pro](https://gridboxpro.com/) - Desktop app for Mac and Windows that designs Gridfinity bins, baseplates and shadowboxes traced from a photo of your tools. Shared project files open with every setting, so anyone can change them for their own drawer. Free while it's in early access, with exporting STL and 3MF included and no account needed. - 2026-11-09.
+* [Gridfinity Generator for SolidCraft](https://github.com/bitcldr/solidcraft-gridfinity-generator) - SolidCraft plugin ported from the Fusion Gridfinity Generator: bins with labels and lids, and baseplates that fill a drawer floor or split to fit your print bed - 2026-12-22.
 
 # Apps
 * [Baseplate Nesting Planner](https://arexey.github.io/public_tools/baseplate-nesting-planner/) - Plans a minimum-plate baseplate layout for a given opening and reports the clip count and the seams that carry no fastener.
