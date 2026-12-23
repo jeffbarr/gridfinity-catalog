@@ -732,6 +732,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Easy Gridfinity Generator](https://easygridfinitygenerator.com/) - Photo of your tools on A4 or Letter paper to a Gridfinity bin with a snug cutout for each tool; paper corners fix the scale and angle, the photo stays on your device. STL and 3MF. First bin free, then a one-time payment - 2026-12-17.
 * [Depthue Gridfinity Generator](https://depthue.com/tools/gridfinity-generator/) - Free in-browser bins (dividers, stacking lip, label shelf, 6x2 mm magnet or M3 screw holes) and baseplates up to 10x10, each checked as one closed solid before the STL or 3MF download, no account - 2026-12-16.
 * [GridPocket](https://3drevolution.net/toolbox/GridPocket/) - Outline to Gridfinity Insert - 2026-12-22.
+* [GridKerf drawer planner](https://gridkerf.com/custom/drawer/) - Free browser planner: enter your drawer size to get the grid, side gaps, tallest bin and baseplate pieces for your printer, then place bins and download the plan as a 1:1 SVG. The [laser-cut baseplate generator](https://gridkerf.com/tools/) is also free (SVG, DXF). Bins are designed on the site or sold as ready-made files - 2026-12-23.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
