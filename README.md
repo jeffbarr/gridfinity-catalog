@@ -733,6 +733,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Depthue Gridfinity Generator](https://depthue.com/tools/gridfinity-generator/) - Free in-browser bins (dividers, stacking lip, label shelf, 6x2 mm magnet or M3 screw holes) and baseplates up to 10x10, each checked as one closed solid before the STL or 3MF download, no account - 2026-12-16.
 * [Mapline Ops Gridfinity 42mm Configurator](https://maplineops-gridfinity.pages.dev) - Free in-browser 42 mm bins (1x1 to 6x6, 2U to 10U, compartments, stacking lip, label shelf, finger scoop, 6x2 mm magnet pockets) and open-frame drawer baseplates (1x1 to 8x8) with a drawer fit calculator; 3D preview and binary STL download, no account. Downloads are free; optional $19 Pro Maker Pack early-access card - 2026-12-20.
 * [GridPocket](https://3drevolution.net/toolbox/GridPocket/) - Outline to Gridfinity Insert - 2026-12-22.
+* [Gridfinity Layout Tool - Bin and Baseplate Generator](https://gridfinitylayouttool.com/gridfinity-generator) - Design bins and baseplates in the browser, and split large baseplates to fit your print bed. Exports STL, STEP, and 3MF. Open source - 2026-12-22.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
