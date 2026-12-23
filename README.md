@@ -731,8 +731,10 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [CadForPrint Gridfinity Bin Generator](https://cadforprint.com/tools/gridfinity-generator) - Free browser-based generator for 42 mm flat-rim Gridfinity bins with custom compartments, tapered baseplate feet, and optional 6x2 mm magnet pockets. Runs locally with no account required and exports STL - 2026-12-18.
 * [Easy Gridfinity Generator](https://easygridfinitygenerator.com/) - Photo of your tools on A4 or Letter paper to a Gridfinity bin with a snug cutout for each tool; paper corners fix the scale and angle, the photo stays on your device. STL and 3MF. First bin free, then a one-time payment - 2026-12-17.
 * [Depthue Gridfinity Generator](https://depthue.com/tools/gridfinity-generator/) - Free in-browser bins (dividers, stacking lip, label shelf, 6x2 mm magnet or M3 screw holes) and baseplates up to 10x10, each checked as one closed solid before the STL or 3MF download, no account - 2026-12-16.
+* [Mapline Ops Gridfinity 42mm Configurator](https://maplineops-gridfinity.pages.dev) - Free in-browser 42 mm bins (1x1 to 6x6, 2U to 10U, compartments, stacking lip, label shelf, finger scoop, 6x2 mm magnet pockets) and open-frame drawer baseplates (1x1 to 8x8) with a drawer fit calculator; 3D preview and binary STL download, no account. Downloads are free; optional $19 Pro Maker Pack early-access card - 2026-12-20.
 * [GridPocket](https://3drevolution.net/toolbox/GridPocket/) - Outline to Gridfinity Insert - 2026-12-22.
 * [GridKerf drawer planner](https://gridkerf.com/custom/drawer/) - Free browser planner: enter your drawer size to get the grid, side gaps, tallest bin and baseplate pieces for your printer, then place bins and download the plan as a 1:1 SVG. The [laser-cut baseplate generator](https://gridkerf.com/tools/) is also free (SVG, DXF). Bins are designed on the site or sold as ready-made files - 2026-12-23.
+* [Gridfinity Layout Tool - Bin and Baseplate Generator](https://gridfinitylayouttool.com/gridfinity-generator) - Design bins and baseplates in the browser, and split large baseplates to fit your print bed. Exports STL, STEP, and 3MF. Open source - 2026-12-22.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
@@ -740,6 +742,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Fusion Gridfinity Generator Mod](https://github.com/jonmooreai/fusion-gridfinity-mod) - Generate baseplate from draws dimensions.
 * [Ultralight Bins - Parametric Generator Edition](https://www.printables.com/model/925520-gridfinity-ultra-light-bin-generator) - Create your own Gridfinity bin (OpenSCAD).
 * [Gridbox Pro](https://gridboxpro.com/) - Desktop app for Mac and Windows that designs Gridfinity bins, baseplates and shadowboxes traced from a photo of your tools. Shared project files open with every setting, so anyone can change them for their own drawer. Free while it's in early access, with exporting STL and 3MF included and no account needed. - 2026-11-09.
+* [Gridfinity Generator for SolidCraft](https://github.com/bitcldr/solidcraft-gridfinity-generator) - SolidCraft plugin ported from the Fusion Gridfinity Generator: bins with labels and lids, and baseplates that fill a drawer floor or split to fit your print bed - 2026-12-22.
 
 # Apps
 * [Baseplate Nesting Planner](https://arexey.github.io/public_tools/baseplate-nesting-planner/) - Plans a minimum-plate baseplate layout for a given opening and reports the clip count and the seams that carry no fastener.
