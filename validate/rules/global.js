@@ -16,11 +16,9 @@ export const columnCountConsistency = {
     for (const table of section.tables) {
       const expectedCols = table.headers.length;
       for (const row of table.rows) {
-        const actualCols = Object.keys(row.cells).length;
-        // Count pipes in raw line for a more accurate check
-        const pipeCount = (row.raw.match(/\|/g) || []).length;
-        // A well-formed row with N columns has N+1 pipes (leading + separators)
-        // But trailing pipe is optional, so allow N or N+1 pipes
+        // row.cells is keyed by header, so its size always equals the header
+        // count; use the number of cells actually found in the row instead.
+        const actualCols = row.cellCount;
         if (actualCols > expectedCols) {
           issues.push({
             line: row.line,

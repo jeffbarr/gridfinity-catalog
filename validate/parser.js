@@ -50,7 +50,7 @@ export function parseSections(markdown) {
  * Parse markdown tables from a content block.
  * @param {string} content - Section content
  * @param {number} sectionStartLine - Line offset for error reporting
- * @returns {Array<{headers: string[], rows: Array<{line: number, raw: string, cells: object}>}>}
+ * @returns {Array<{headers: string[], rows: Array<{line: number, raw: string, cellCount: number, cells: object}>}>}
  */
 function parseTables(content, sectionStartLine) {
   const lines = content.split('\n');
@@ -78,6 +78,7 @@ function parseTables(content, sectionStartLine) {
         table.rows.push({
           line: sectionStartLine + i,
           raw,
+          cellCount: cells.length,
           cells: cellObj,
         });
         i++;
@@ -107,8 +108,17 @@ function isSeparatorRow(line) {
  * Parse a single table row into an array of cell values.
  */
 function parseTableRow(line) {
-  // Remove leading/trailing pipes and split
-  const trimmed = line.trim();
-  const withoutOuter = trimmed.replace(/^\|/, '').replace(/\|$/, '');
-  return withoutOuter.split('|').map(cell => cell.trim());
+  const row = line.trim();
+  const cells = [];
+  let start = 1; // parseTables only passes lines starting with a pipe
+  for (let i = start; i < row.length; i++) {
+    if (row[i] === '\\') {
+      i++; // an escaped pipe belongs to the cell
+    } else if (row[i] === '|') {
+      cells.push(row.slice(start, i).trim());
+      start = i + 1;
+    }
+  }
+  if (start < row.length) cells.push(row.slice(start).trim());
+  return cells;
 }
