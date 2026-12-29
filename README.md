@@ -737,6 +737,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Gridfinity Layout Tool - Bin and Baseplate Generator](https://gridfinitylayouttool.com/gridfinity-generator) - Design bins and baseplates in the browser, and split large baseplates to fit your print bed. Exports STL, STEP, and 3MF. Open source - 2026-12-22.
 * [Gridfinity Configurator](https://flexmodel3d.com/products/gridfinity) - Create a place for everything in your drawer - 2026-12-23.
 * [Ply and Plastic Gridfinity Generator](https://plyandplastic.com/gridfinity-bin-generator/) - Free in-browser bins (compartments, stacking lip, label shelf, 6x2 mm magnet holes) and a baseplate worked out from your drawer size. Shows plastic weight and print cost before you save the STL. No account, nothing uploaded. - 2026-12-26.
+* [ShapeSlot](https://shapeslot.com/?from=catalog) - Trays made from photos of your tools: one from above gives each pocket its outline, and one from the side gives it a floor that follows the tool. Also toolboxes built around the tray, divided bins, and baseplates cut to your drawer - 2026-12-24.
 
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
