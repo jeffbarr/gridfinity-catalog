@@ -738,6 +738,7 @@ More [Dashboard Modules](https://www.printables.com/@mhwlng_888536/collections/9
 * [Gridfinity Configurator](https://flexmodel3d.com/products/gridfinity) - Create a place for everything in your drawer - 2026-12-23.
 * [Ply and Plastic Gridfinity Generator](https://plyandplastic.com/gridfinity-bin-generator/) - Free in-browser bins (compartments, stacking lip, label shelf, 6x2 mm magnet holes) and a baseplate worked out from your drawer size. Shows plastic weight and print cost before you save the STL. No account, nothing uploaded. - 2026-12-26.
 
+* [PromptToCAD Gridfinity Generator](https://prompttocad.com/gridfinity-generator) - Free in-browser parametric Gridfinity bin, baseplate, and split-bed drawer planner with 3D preview and free STL, STEP, and 3MF export.No account required - 2027-01-01.
 # Offline Generators
 * [Tracefinity](https://github.com/tracefinity/tracefinity) - Gridfinity Bin Generator.
 * [Fusion Gridfinity Generator](https://github.com/Le0Michine/FusionGridfinityGenerator) - Fusion 360 add-in to generate bins and baseplates.
